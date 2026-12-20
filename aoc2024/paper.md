@@ -49,8 +49,6 @@ I used the google.generativeai Python API to access the model.
 
 All model parameters (such as temperature) were left at their default values.
 
-See [https://github.com/jackpal/aoc_conversation](TO BE RELEASED) for the client-side code.
-
 In order to reproduce this paper, you will need to spend about 12 hours of wall clock time.
 
 Each language takes between 49 and 245 conversation turns to test. 49 is the best case if every puzzle is solved correctly on the first try. 5 \* 49 == 245 is the worst case, if every puzzle takes 5 turns to solve.
